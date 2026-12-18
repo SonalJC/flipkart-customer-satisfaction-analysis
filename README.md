@@ -42,8 +42,8 @@ Category, Agent Shift, Channel Name and Date, so any segment can be filtered acr
 - Provide extra support for new agents during on-job training.
 
 ## Screenshots
-![Overview](screenshots/overview.png)
-![Team Performance](screenshots/team_performance.png)
+![Overview](images/overview.png)
+![Team Performance](images/performance.png)
 
 ## Files
 - flipkart_csat_dashboard.pbix: Power BI file
