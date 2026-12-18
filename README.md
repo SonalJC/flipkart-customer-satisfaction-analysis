@@ -47,8 +47,7 @@ Category, Agent Shift, Channel Name and Date, so any segment can be filtered acr
 
 ## Files
 - flipkart_csat_dashboard.pbix: Power BI file
-- flipkart_csat_dashboard.pdf: Dashboard export
-- screenshots/: Dashboard images
+- images/: Dashboard images
 
 ## Note
 Insights are based on the overall data. Filtering with slicers will change the numbers shown in the charts.
